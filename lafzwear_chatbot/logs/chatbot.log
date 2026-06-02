@@ -1,0 +1,139 @@
+[2026-05-12 15:43:38,260] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2026-05-12 15:43:43,841] WARNING django.request: Not Found: /favicon.ico
+[2026-05-12 15:43:56,321] INFO chatbot: Chat request | session=None | message=hello price of shirt
+[2026-05-12 15:43:56,324] INFO chatbot: Knowledge base loaded: 15 categories, 120 total entries
+[2026-05-12 15:43:56,581] ERROR chatbot: Groq HTTP 403: error code: 1010
+[2026-05-12 15:44:11,054] INFO chatbot: Chat request | session=None | message=price of a shirt
+[2026-05-12 15:44:11,319] ERROR chatbot: Groq HTTP 403: error code: 1010
+[2026-05-12 15:44:49,038] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2026-05-12 15:45:05,489] INFO chatbot: Chat request | session=None | message=hello my name is asima price of a shirt
+[2026-05-12 15:45:05,493] INFO chatbot: Knowledge base loaded: 15 categories, 120 total entries
+[2026-05-12 15:45:06,796] ERROR chatbot: Groq HTTP 403: error code: 1010
+[2026-05-12 15:45:22,225] INFO chatbot: Chat request | session=None | message=how i can order
+[2026-05-12 15:45:22,449] ERROR chatbot: Groq HTTP 403: error code: 1010
+[2026-05-12 15:46:33,633] INFO django.utils.autoreload: C:\lafzwear_chatbot\lafzwear_chatbot\lafzwear\settings.py changed, reloading.
+[2026-05-12 15:47:15,207] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2026-05-12 15:47:21,332] INFO chatbot: Chat request | session=None | message=How do I place an order?
+[2026-05-12 15:47:21,337] INFO chatbot: Knowledge base loaded: 15 categories, 120 total entries
+[2026-05-12 15:47:21,601] ERROR chatbot: Groq HTTP 403: error code: 1010
+[2026-05-12 15:48:59,256] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2026-05-12 15:49:12,981] WARNING django.request: Not Found: /favicon.ico
+[2026-05-12 15:49:21,194] INFO chatbot: Chat request | session=None | message=hello
+[2026-05-12 15:49:21,196] INFO chatbot: Knowledge base loaded: 15 categories, 120 total entries
+[2026-05-12 15:49:21,426] ERROR chatbot: Groq HTTP 403: error code: 1010
+[2026-05-12 15:49:35,374] INFO chatbot: Chat request | session=None | message=how i can order shirt
+[2026-05-12 15:49:35,574] ERROR chatbot: Groq HTTP 403: error code: 1010
+[2026-05-12 15:50:14,076] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2026-05-12 15:50:20,523] INFO chatbot: Chat request | session=None | message=How do I place an order?
+[2026-05-12 15:50:20,526] INFO chatbot: Knowledge base loaded: 15 categories, 120 total entries
+[2026-05-12 15:50:20,774] ERROR chatbot: Groq HTTP 403: error code: 1010
+[2026-05-12 15:50:24,685] INFO chatbot: Chat request | session=None | message=ok
+[2026-05-12 15:50:24,891] ERROR chatbot: Groq HTTP 403: error code: 1010
+[2026-05-12 15:52:13,091] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2026-05-12 15:52:23,423] INFO chatbot: Chat request | session=None | message=How do I place an order?
+[2026-05-12 15:52:24,101] INFO chatbot: Knowledge base loaded: 15 categories, 120 total entries
+[2026-05-12 15:52:25,451] INFO httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-05-12 15:52:25,477] INFO chatbot: Groq response OK | model=llama-3.3-70b-versatile | tokens=4878
+[2026-05-12 15:53:30,604] INFO chatbot: Chat request | session=0ge9o2yeczp2j6git6o6999bm72qzm69 | message=pfuck you
+[2026-05-12 15:53:31,538] INFO httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-05-12 15:53:31,540] INFO chatbot: Groq response OK | model=llama-3.3-70b-versatile | tokens=4913
+[2026-05-12 15:54:27,994] INFO chatbot: Chat request | session=0ge9o2yeczp2j6git6o6999bm72qzm69 | message=how msny days it take to reach mr
+[2026-05-12 15:54:28,951] INFO httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-05-12 15:54:28,952] INFO chatbot: Groq response OK | model=llama-3.3-70b-versatile | tokens=4953
+[2026-05-12 15:54:47,755] INFO chatbot: Chat request | session=0ge9o2yeczp2j6git6o6999bm72qzm69 | message=who is owner of this brand
+[2026-05-12 15:54:48,413] INFO httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-05-12 15:54:48,415] INFO chatbot: Groq response OK | model=llama-3.3-70b-versatile | tokens=4991
+[2026-05-12 15:55:01,812] INFO chatbot: Chat request | session=0ge9o2yeczp2j6git6o6999bm72qzm69 | message=share e site link of this
+[2026-05-12 15:55:02,467] INFO httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-05-12 15:55:02,469] INFO chatbot: Groq response OK | model=llama-3.3-70b-versatile | tokens=5029
+[2026-05-12 15:55:12,581] INFO chatbot: Chat request | session=0ge9o2yeczp2j6git6o6999bm72qzm69 | message=hi
+[2026-05-12 15:55:13,414] INFO httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-05-12 15:55:13,416] INFO chatbot: Groq response OK | model=llama-3.3-70b-versatile | tokens=5082
+[2026-05-12 15:56:11,216] INFO chatbot: Chat request | session=0ge9o2yeczp2j6git6o6999bm72qzm69 | message=which payment method it supports
+[2026-05-12 15:56:12,074] INFO httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-05-12 15:56:12,075] INFO chatbot: Groq response OK | model=llama-3.3-70b-versatile | tokens=5128
+[2026-05-12 19:29:20,293] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2026-05-12 19:29:49,395] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2026-05-12 19:30:20,986] INFO django.utils.autoreload: C:\lafzwear_chatbot\lafzwear_chatbot\chatbot\apps.py changed, reloading.
+[2026-05-12 19:30:23,700] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2026-05-12 19:30:37,015] WARNING django.request: Not Found: /favicon.ico
+[2026-05-12 19:30:52,440] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2026-05-12 19:31:05,614] WARNING django.request: Not Found: /favicon.ico
+[2026-05-12 19:31:08,883] INFO chatbot: Chat request | session=0ge9o2yeczp2j6git6o6999bm72qzm69 | message=How do I contact support?
+[2026-05-12 19:31:09,418] INFO chatbot: Knowledge base loaded: 15 categories, 120 total entries
+[2026-05-12 19:31:10,735] INFO httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-05-12 19:31:10,771] INFO chatbot: Groq response OK | model=llama-3.3-70b-versatile | tokens=5197
+[2026-05-12 19:31:38,073] INFO chatbot: Chat request | session=0ge9o2yeczp2j6git6o6999bm72qzm69 | message=can u tell me it also sold tote bags
+[2026-05-12 19:31:38,715] INFO httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-05-12 19:31:38,717] INFO chatbot: Groq response OK | model=llama-3.3-70b-versatile | tokens=5238
+[2026-05-12 19:31:53,811] INFO chatbot: Chat request | session=0ge9o2yeczp2j6git6o6999bm72qzm69 | message=price of a shirt
+[2026-05-12 19:31:55,011] INFO httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-05-12 19:31:55,013] INFO chatbot: Groq response OK | model=llama-3.3-70b-versatile | tokens=5300
+[2026-05-12 19:32:09,299] INFO chatbot: Chat request | session=0ge9o2yeczp2j6git6o6999bm72qzm69 | message=price kya ha shirt ke
+[2026-05-12 19:32:10,047] INFO httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-05-12 19:32:10,049] INFO chatbot: Groq response OK | model=llama-3.3-70b-versatile | tokens=5364
+[2026-05-12 19:32:16,060] INFO chatbot: Chat request | session=0ge9o2yeczp2j6git6o6999bm72qzm69 | message=acha
+[2026-05-12 19:32:16,395] INFO httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-05-12 19:32:16,396] INFO groq._base_client: Retrying request to /openai/v1/chat/completions in 12.000000 seconds
+[2026-05-12 19:32:29,935] INFO httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-05-12 19:32:29,936] INFO chatbot: Groq response OK | model=llama-3.3-70b-versatile | tokens=5339
+[2026-05-12 19:32:47,848] INFO chatbot: Chat request | session=0ge9o2yeczp2j6git6o6999bm72qzm69 | message=hi
+[2026-05-12 19:32:48,181] INFO httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-05-12 19:32:48,183] INFO groq._base_client: Retrying request to /openai/v1/chat/completions in 7.000000 seconds
+[2026-05-12 19:32:55,790] INFO httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-05-12 19:32:55,792] INFO chatbot: Groq response OK | model=llama-3.3-70b-versatile | tokens=5357
+[2026-05-12 19:33:07,877] INFO chatbot: Chat request | session=0ge9o2yeczp2j6git6o6999bm72qzm69 | message=its support easypaisa
+[2026-05-12 19:33:08,149] INFO httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-05-12 19:33:08,150] INFO groq._base_client: Retrying request to /openai/v1/chat/completions in 14.000000 seconds
+[2026-05-12 19:33:22,413] INFO httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-05-12 19:33:22,414] INFO groq._base_client: Retrying request to /openai/v1/chat/completions in 2.000000 seconds
+[2026-05-12 19:33:24,993] INFO httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-05-12 19:33:24,995] INFO chatbot: Groq response OK | model=llama-3.3-70b-versatile | tokens=5368
+[2026-05-12 19:51:30,897] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2026-05-12 19:51:36,338] WARNING django.request: Not Found: /favicon.ico
+[2026-05-12 19:51:52,366] INFO chatbot: Chat request | session=0ge9o2yeczp2j6git6o6999bm72qzm69 | message=hello
+[2026-05-12 19:51:52,981] INFO chatbot: Knowledge base loaded: 15 categories, 120 total entries
+[2026-05-12 19:51:54,149] INFO httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-05-12 19:51:54,187] INFO chatbot: Groq response OK | model=llama-3.3-70b-versatile | tokens=5383
+[2026-05-12 19:57:20,358] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2026-05-12 19:57:32,384] INFO chatbot: Chat request | session=0ge9o2yeczp2j6git6o6999bm72qzm69 | message=What are your shirt prices?
+[2026-05-12 19:57:32,872] INFO chatbot: Knowledge base loaded: 15 categories, 120 total entries
+[2026-05-12 19:57:33,961] INFO httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-05-12 19:57:33,990] INFO chatbot: Groq response OK | model=llama-3.3-70b-versatile | tokens=5422
+[2026-05-12 19:57:38,729] INFO chatbot: Chat request | session=0ge9o2yeczp2j6git6o6999bm72qzm69 | message=hi
+[2026-05-12 19:57:39,715] INFO httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-05-12 19:57:39,716] INFO chatbot: Groq response OK | model=llama-3.3-70b-versatile | tokens=5415
+[2026-05-12 19:57:51,463] INFO chatbot: Chat request | session=0ge9o2yeczp2j6git6o6999bm72qzm69 | message=salam
+[2026-05-12 19:57:51,778] INFO httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-05-12 19:57:51,780] INFO groq._base_client: Retrying request to /openai/v1/chat/completions in 8.000000 seconds
+[2026-05-12 19:58:00,440] INFO httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-05-12 19:58:00,442] INFO chatbot: Groq response OK | model=llama-3.3-70b-versatile | tokens=5423
+[2026-05-12 19:58:03,857] INFO chatbot: Chat request | session=0ge9o2yeczp2j6git6o6999bm72qzm69 | message=AOA
+[2026-05-12 19:58:04,193] INFO httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-05-12 19:58:04,195] INFO groq._base_client: Retrying request to /openai/v1/chat/completions in 25.000000 seconds
+[2026-05-12 19:58:30,166] INFO httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-05-12 19:58:30,168] INFO chatbot: Groq response OK | model=llama-3.3-70b-versatile | tokens=5407
+[2026-05-12 19:58:43,964] INFO chatbot: Chat request | session=0ge9o2yeczp2j6git6o6999bm72qzm69 | message=tote bags are available
+[2026-05-12 19:58:44,346] INFO httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-05-12 19:58:44,347] INFO groq._base_client: Retrying request to /openai/v1/chat/completions in 12.000000 seconds
+[2026-05-12 19:58:57,104] INFO httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-05-12 19:58:57,107] INFO chatbot: Groq response OK | model=llama-3.3-70b-versatile | tokens=5431
+[2026-05-12 19:59:14,901] INFO chatbot: Chat request | session=0ge9o2yeczp2j6git6o6999bm72qzm69 | message=k bye
+[2026-05-12 19:59:15,244] INFO httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+[2026-05-12 19:59:15,245] INFO groq._base_client: Retrying request to /openai/v1/chat/completions in 9.000000 seconds
+[2026-05-12 19:59:26,173] INFO httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-05-12 19:59:26,175] INFO chatbot: Groq response OK | model=llama-3.3-70b-versatile | tokens=5416
+[2026-06-02 13:25:01,675] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2026-06-02 13:25:11,768] WARNING django.request: Not Found: /favicon.ico
+[2026-06-02 13:25:17,748] INFO chatbot: Chat request | session=None | message=hello
+[2026-06-02 13:25:17,750] ERROR chatbot: Groq error: No module named 'groq'
+[2026-06-02 13:25:29,769] INFO chatbot: Chat request | session=None | message=hi
+[2026-06-02 13:25:29,771] ERROR chatbot: Groq error: No module named 'groq'
+[2026-06-02 13:28:29,681] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2026-06-02 13:28:38,922] INFO chatbot: Chat request | session=None | message=hello
+[2026-06-02 13:28:39,757] INFO chatbot: Knowledge base loaded: 15 categories, 120 total entries
+[2026-06-02 13:28:40,906] INFO httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-06-02 13:28:40,947] INFO chatbot: Groq response OK | model=llama-3.3-70b-versatile | tokens=4865
+[2026-06-02 13:52:01,710] INFO chatbot: Chat request | session=4clb0l8cw0et9b3331gacux0d3p51vbr | message=price
+[2026-06-02 13:52:02,807] INFO httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-06-02 13:52:02,807] INFO chatbot: Groq response OK | model=llama-3.3-70b-versatile | tokens=4922
